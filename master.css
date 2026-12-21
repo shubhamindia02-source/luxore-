@@ -272,12 +272,14 @@ header {
   padding: 10px 10px;
   cursor: pointer;
   overflow: hidden;
+ 
 }
 
 .card-img {
-  width: 108.4%;
-  margin-left: -10px;
-  margin-top: -10px;
+  width: 100%;
+ 
+  
+  
 }
 
 a {
