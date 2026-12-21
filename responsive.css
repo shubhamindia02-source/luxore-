@@ -163,13 +163,14 @@
     width: 100%;
     margin: 0;
     padding: 8px;
+    background-color: red;
   }
 
   .card-img {
     display: block;
-    width: calc(100% + 16px);
+   width: 100%;
     height: auto;
-    margin: -8px 0 0 -8px;
+   margin: auto;
   }
 
   #card a h3 {
@@ -443,7 +444,7 @@
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     gap: 10px;
-
+     
 
   }
 
@@ -451,9 +452,15 @@
     width: 100%;
   }
 
-  .card-img {
-    width: 110%;
+    .card-img {
+    display: block;
+   width: 100%;
+    height: auto;
+   margin: auto;
+
   }
+
+
 
   .point {
     margin-top: 25px;
@@ -558,9 +565,12 @@
    #card {
     width: 100%;
   }
-
   .card-img {
-    width: 110%;
+    display: block;
+   width: 100%;
+    height: auto;
+   margin: auto;
+
   }
 
   
